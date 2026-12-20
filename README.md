@@ -1,4 +1,4 @@
-# パワプロクンポケット9 NDS 한국어 패치 v1.0.7
+# パワプロクンポケット9 NDS 한국어 패치 v1.0.7.1
 
 2026-12-20 배포 · 일본판 Power Pro Kun Pocket 9 (APIJ, revision 0) 전용
 
@@ -14,14 +14,14 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| PP9-KO-v1.0.7.nds | 67,108,864 | 906dbe529b2c3e3b3233a5eb7ce4f853ed5cdf4b6b943908816b396749575549 |
+| PP9-KO-v1.0.7.1.nds | 67,108,864 | abbc92136c5c49b6749c7ee03e98d14fe26806e41172759446c9f02faf39a676 |
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| PP9-KO-v1.0.7.zip | 5,963,898 | 135ca0b097e77d17460cc64cc22ae1b8230116d21d1d37931a2cdf05dce2c73d |
-| PP9-KO-v1.0.7.bps | 10,158,391 | c68522ece5fe6803d2fc6f394de87bc4b13238ea590aa199e753cb284543b6d9 |
+| PP9-KO-v1.0.7.1.zip | 5,962,678 | d202c70547f21f8d361856ca5135fd165806999e4c2839265a80554a1cb969a3 |
+| PP9-KO-v1.0.7.1.bps | 10,158,238 | f5027783bc4df95a0cb357ac548e3b0914952c0b3cd9eee2febc475bf79040c8 |
 
 ZIP에는 BPS 패치, 적용 스크립트(apply_patch.py, bps.py), 설명서(README.txt), manifest.json, 글꼴 라이선스(OFL.txt), SHA256SUMS.txt가 들어 있습니다. 내려받은 파일은 SHA256SUMS.txt로 확인할 수 있습니다.
 
